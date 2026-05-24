@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nhạc của Lâm Phú Quý</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Signika+Negative:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="music-container" id="musicContainer">
+    <header class="player-header">
+      <h1>Trình Phát Nhạc</h1>
+    </header>
+
+    <div class="disc-wrapper">
+      <div class="cd-thumb"></div>
+    </div>
+
+    <div class="song-info">
+      <h2 id="current-title">Chọn bài hát...</h2>
+    </div>
+  
+    <section class="player-controls">
+      <div class="buttons">
+        <button id="prev" title="Bài trước"><i class="fas fa-backward"></i></button>
+        <button id="play" class="play-btn" title="Phát/Tạm dừng"><i class="fas fa-play"></i></button>
+        <button id="next" title="Bài tiếp theo"><i class="fas fa-forward"></i></button>
+      </div>
+      
+      <button id="toggleList"><i class="fas fa-list"></i> Danh sách</button>
+    </section>
+
+    <ul id="playlist" class="hidden">
+      <li data-src="./music/amthambenem.mp3">Âm Thầm Bên Em</li>
+      <li data-src="./music/binhyen.mp3">Bình Yên</li>
+      <li data-src="./music/moshi.mp3">Moshi Moshi</li>
+      <li data-src="./music/sunghiepchuong.mp3">Sự Nghiệp Chướng</li>
+      <li data-src="./music/tamlongson.mp3">Tấm Lòng Son</li>
+      <li data-src="./music/thaytoiyeucoay.mp3">Thay Tôi Yêu Cô Ấy</li>
+      <li data-src="./music/thoithethethoi.mp3">Thời Thế Thế Thời</li>
+      <li data-src="./music/trachoem.mp3">Trả Cho Em</li>
+    </ul>
+  </main>
+
+  <audio id="audio"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
